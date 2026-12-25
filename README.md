@@ -142,20 +142,6 @@ BRAID-FlowMatcher-main/
     └── assets/                 # README figures
 ```
 
-Generated training artifacts are not source files and are therefore shown separately:
-
-```text
-flow_result/
-├── flow_best2.pt
-├── vocab.json
-├── cell2id.json
-├── theta_mean.npy
-└── theta_std.npy
-
-checkpoints/
-└── best_model_epoch*_auc*.pt
-```
-
 ---
 
 ## Environment
