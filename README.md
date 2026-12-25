@@ -300,19 +300,6 @@ The interface is a research prototype. It is not a clinical decision-support sys
 
 ---
 
-## Release Completeness
-
-This repository contains the principal publication scripts and the two tabular datasets. A fully executable archival release should additionally contain or link to:
-
-- `dataset.py`, `models.py`, and `utils.py`, which are imported by `self_assembly_train.py`;
-- the trained self-assembly checkpoint, if pretrained inference is intended;
-- the `flow_result/` checkpoint and metadata files, if inference without retraining is intended;
-- the compound-to-herb mapping table required by `herb_prediction.py`;
-- a pinned dependency file and software-version record.
-
-These items are intentionally stated here so that reviewers can distinguish source code, generated artifacts, and external application data. Do not treat a missing generated checkpoint as part of the training dataset.
-
----
 
 ## Reproducibility Notes
 
